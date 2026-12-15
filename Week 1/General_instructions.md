@@ -300,7 +300,7 @@ You should now see `(.venv)` at the beginning of your terminal prompt.
 python -m pip install --upgrade pip
 pip install notebook ipykernel numpy matplotlib
 ```
-
+(you don't need to install notebook if you intend to work in vscode with the jupyter extension (you can look up/ask AI how to set up VS code for this))
 ### Step 6: Launch Jupyter Notebook
 
 ```bash
