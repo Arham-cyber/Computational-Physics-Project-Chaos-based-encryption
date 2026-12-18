@@ -1,6 +1,5 @@
 # Meeting Notes
 
-**Date: 15 December 2026**
 
 ## Tasks
 
